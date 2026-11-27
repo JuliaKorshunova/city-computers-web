@@ -1,0 +1,969 @@
+/* Основные стили */
+body {
+    font-family: Roboto;
+    margin: 0;
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    padding: 20px;
+}
+
+/* Шапка */
+header {
+    background: #424242;
+    color: white;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Навигация */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 0;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    color: #8b00ff;
+}
+
+/* Подвал */
+footer {
+    background: #424242;
+    color: white;
+    padding: 15px 40px;
+    box-sizing: border-box;
+    text-align: center;
+    margin-top: auto;
+}
+
+/* Кнопка редактирования */
+.edit-products-btn {
+    padding: 16px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    background: #424242;
+    color: white;
+}
+
+.edit-products-btn:hover {
+    background: #8b00ff;
+}
+
+/* Кнопка добавления */
+.add-product-btn {
+    padding: 16px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    background: #8b00ff;
+    color: white;
+}
+
+.add-product-btn:hover {
+    background: #7a00e0;
+}
+
+/* Заголовки */
+.section-title {
+    font-size: 28px;
+    color: #424242;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.welcome-title {
+    color: #424242;
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Сетка товаров */
+.products {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.product {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product img {
+    height: 150px;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+.product-info {
+    margin-bottom: 15px;
+}
+
+/* Название товара */
+.product-name {
+    color: #424242;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 8px 0;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* Цена товара */
+.product-price {
+    color: #424242;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+    font-size: 18px;
+}
+
+.product a {
+    background: #616161;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 3px;
+    margin-top: auto;
+    width: 80%;
+}
+
+.product a:hover {
+    background: #8b00ff;
+}
+
+/* Шапка каталога */
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Приветственное сообщение */
+.welcome-message {
+    text-align: center;
+    background: #eeeeee;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.welcome-message p {
+    font-size: 18px;
+    color: #666;
+    margin: 0 0 20px 0;
+}
+
+/* Карточки контактов */
+.contact-cards {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 30px 0;
+}
+
+.contact-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+.contact-heading {
+    color: #424242;
+    margin: 0 0 10px 0;
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contact-text {
+    margin: 5px 0;
+    color: #424242;
+    font-size: 16px;
+}
+
+.welcome-text {
+    font-size: 18px;
+    color: #666;
+    margin: 0 0 20px 0;
+}
+
+.contact-note {
+    color: #757575;
+    margin: 10px 0;
+}
+
+/* Детальная страница товара */
+.product-detail-card {
+    display: flex;
+    gap: 40px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1000px;
+    box-sizing: border-box;
+}
+
+.product-detail-card img {
+    height: 300px;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+.product-detail-info {
+    flex: 1;
+    max-width: 100%;
+}
+
+.product-detail-name {
+    color: #424242;
+    margin: 0 0 20px 0;
+    font-size: 32px;
+    text-align: left;
+    width: 100%;
+    font-weight: bold;
+}
+
+.product-detail-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8b00ff;
+    margin-bottom: 25px;
+    text-align: left;
+    width: 100%;
+}
+
+.product-description {
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.description-title {
+    margin-bottom: 15px;
+    font-size: 20px;
+    text-align: left;
+    width: 100%;
+    font-weight: bold;
+    color: #424242;
+}
+
+.description-text {
+    font-size: 16px;
+    color: #424242;
+    text-align: left;
+}
+
+.error-message {
+    text-align: center;
+    color: #dc3545;
+    font-size: 18px;
+    margin: 40px 0;
+    padding: 20px;
+    background: #f8d7da;
+    border-radius: 5px;
+    border: 1px solid #f5c6cb;
+}
+
+.back-link {
+    display: inline-block;
+    background: #616161;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    max-width: 400px;
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+}
+
+.back-link:hover {
+    background: #8b00ff;
+}
+
+/* Основные стили для форм */
+.product-form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-control.error {
+    border-color: #dc3545;
+    background: #f8d7da;
+}
+
+.form-error {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    background: #8b00ff;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #7a00e0;
+}
+
+.submit-btn:disabled {
+    background: #a0a0a0;
+}
+
+.cancel-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    background: #6c757d;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background: #545b62;
+}
+
+.cancel-btn:disabled {
+    background: #a0a0a0;
+}
+
+/* Стили сообщений */
+.message {
+    padding: 12px;
+    border-radius: 4px;
+    margin: 20px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    color: #6c757d;
+}
+
+/* Стили для страницы редактирования товаров */
+.products-edit-list {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(2, 1fr); 
+    width: 100%; 
+    margin: 0 auto; 
+}
+
+.edit-product-form {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    width: 100%; 
+    padding: 25px;
+    box-sizing: border-box; 
+    height: fit-content; 
+}
+
+
+.edit-product-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-card {
+    padding: 25px;
+}
+
+.form-card h3 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ecf0f1;
+    text-align: center;
+}
+
+/* Кнопка в форме редактирования */
+.edit-product-form .submit-btn {
+    width: 100%;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.no-products {
+    text-align: center;
+    color: #6c757d;
+    font-size: 18px;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.content-clients {
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.client-card {
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.client-name {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.client-info {
+    color: #666;
+    margin: 5px 0;
+}
+
+.profile-card {
+    max-width: 500px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-name {
+    font-size: 24px;
+    color: #333;
+    margin: 0 0 5px 0;
+    font-weight: 600;
+}
+
+.profile-email {
+    color: #666;
+    font-size: 16px;
+    margin: 0;
+}
+
+.profile-details {
+    margin: 20px 0;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: #666;
+    font-size: 15px;
+}
+
+.detail-value {
+    color: #333;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.detail-value.active {
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+.password-field {
+    color: #888;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+
+/* =============== АДАПТИВ =============== */
+
+/* Адаптив для 992px - 1199px */
+@media (max-width: 1199px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .product {
+        padding: 15px;
+    }
+
+    .contact-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-detail-card {
+        width: 95%;
+        max-width: 900px;
+        gap: 30px;
+        padding: 35px;
+    }
+
+    .product-detail-card img {
+        height: 280px;
+    }
+
+    .product-detail-name {
+        font-size: 28px;
+    }
+
+    .product-detail-price {
+        font-size: 24px;
+    }
+
+    .description-title {
+        font-size: 18px;
+    }
+
+    .description-text {
+        font-size: 15px;
+    }
+}
+
+/* Адаптив для 768px - 991px */
+@media (max-width: 991px) {
+    .products-edit-list {
+        grid-template-columns: 1fr; /* Одна колонка! */
+    }
+    .header-content {
+        height: 55px;
+    }
+    
+    .logo {
+        font-size: 22px;
+    }
+    
+    .nav-link {
+        font-size: 16px;
+    }
+
+    .container {
+        padding: 30px;
+    }
+
+    .welcome-title {
+        font-size: 22px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product {
+        padding: 15px;
+    }
+
+    .contact-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-detail-card {
+        width: 100%;
+        max-width: 800px;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .product-detail-card img {
+        height: 250px;
+    }
+
+    .product-detail-name {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .product-detail-price {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .description-title {
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+
+    .description-text {
+        font-size: 15px;
+    }
+
+    .back-link {
+        width: 80%;
+    }
+}
+
+/* Адаптив для 576px - 767px */
+@media (max-width: 767px) {
+    
+    /* Шапка */
+    .header-content {
+        flex-direction: column;
+        height: auto;
+        gap: 12px;
+        padding: 15px 0;
+    }
+    
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    
+    .nav-link {
+        font-size: 15px;
+        padding: 6px 12px;
+    }
+
+    .welcome-title {
+        font-size: 20px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .catalog-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product {
+        padding: 15px;
+        min-height: 300px;
+    }
+
+    .product img {
+        height: 120px;
+    }
+
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .product-detail-card {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+        width: 100%;
+        max-width: 600px;
+        padding: 25px;
+        margin: 20px auto;
+        gap: 20px;
+    }
+
+    .product-detail-card img {
+        height: 220px;
+        max-width: 100%;
+        margin: 0 auto; 
+        display: block;
+    }
+
+    .product-detail-info {
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .product-detail-name {
+        font-size: 24px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .product-detail-price {
+        font-size: 20px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .product-description {
+        text-align: center;
+    }
+
+    .description-title {
+        font-size: 16px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .description-text {
+        font-size: 14px;
+        margin-bottom: 20px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .back-link {
+        padding: 10px 20px;
+        width: 90%;
+        font-size: 15px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .error-message {
+        font-size: 16px;
+        margin: 30px 0;
+        padding: 15px;
+    }
+}
+
+/* Адаптив до 575px */
+@media (max-width: 575px) {
+    /* Шапка */
+    .header-content {
+        padding: 10px 0;
+        gap: 10px;
+    }
+    
+    .logo {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .welcome-title {
+        font-size: 18px;
+    }
+    .section-title {
+        font-size: 22px;
+    }
+    .products {
+        grid-template-columns: 1fr;
+    }
+    .product {
+        padding: 15px;
+        min-height: 280px;
+    }
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .product-detail-card {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+        width: 100%;
+        max-width: 500px;
+        padding: 20px;
+        margin: 15px auto;
+        gap: 15px;
+    }
+
+    .product-detail-card img {
+        height: 200px;
+        max-width: 100%;
+        margin: 0 auto; 
+        display: block;
+    }
+
+    .product-detail-name {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .product-detail-price {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .description-title {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .description-text {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .back-link {
+        padding: 8px 16px;
+        font-size: 14px;
+        margin: 0 auto; 
+        display: block;
+    }
+
+    .error-message {
+        font-size: 14px;
+        margin: 20px 0;
+        padding: 12px;
+    }
+
+    .catalog-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .edit-products-btn,
+    .add-product-btn {
+        padding: 12px 18px;
+        font-size: 18px;
+        text-align: center;
+    }
+}
+
+
+
